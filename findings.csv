@@ -1,0 +1,10 @@
+Question,Finding
+Q1,"All 36 files contain 31,000 rows each; total 1,116,000 ordered samples, not independent people."
+Q2,Missing values: 0 before and 0 after. No imputation needed.
+Q3,ch01 has the highest median recording IQR (14.40); ch11 has the lowest (9.54).
+Q4,"Maximum flag rate: 12.51% (s14, ch02); values retained because flags alone do not prove corruption."
+Q5,"Longest exact equal-value run: 514 samples (s03, ch01); without sampling metadata, its duration is unknown."
+Q6,"For s00 ch01, RMS ranges from 1.22 to 40.20 across 62 windows."
+Q7,3 of 19 channels exceed |skew| 0.5; maximum absolute skew is 6.55. Signed values are retained; robust summaries complement means.
+Q8,"In s00 the strongest absolute channel-pair correlation is ch04–ch17, r=0.987. Correlation is not causal."
+Q9,"Recording RMS ranges from 6.31 to 17.91; highest: s01. These features describe amplitude, not cognitive state."
