@@ -1,6 +1,0 @@
-Table,Primary key,Foreign keys,Purpose
-recordings,recording_id,—,recording lookup
-channels,channel_id,—,channel lookup
-samples,recording_id + sample_index,recording_id,ordered measurements
-recording_channels,recording_id + channel_id,both lookup IDs,many-to-many junction
-windows,recording_id + sample_start,recording_id,ordered window summaries
